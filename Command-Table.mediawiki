@@ -1,0 +1,26 @@
+
+=== Debug ===
+Creates and manages fake accounts for debugging.
+
+{|-
+! Command
+! Result
+|-
+| debug
+| Create and login to a temporary account
+|}
+
+=== Movement ===
+{|-
+! Command
+! Result
+|-
+| go [direction]
+| Move the player in the given direction
+|-
+| exits
+| print the exits of the current room
+|-
+| look
+| print the description of the current room
+|}
